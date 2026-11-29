@@ -1,0 +1,11 @@
+{
+  "appId": "mx.senasenvivo.app",
+  "appName": "Señas en Vivo",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

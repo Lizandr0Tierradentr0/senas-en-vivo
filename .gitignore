@@ -1,0 +1,4 @@
+node_modules/
+android/
+www/mediapipe/
+www/capacitor.js
